@@ -1,0 +1,8 @@
+<resources>
+    <color name="brand_blue">#2457C5</color>
+    <color name="brand_green">#0B7A53</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_muted">#F4F6FA</color>
+    <color name="text_primary">#172033</color>
+    <color name="text_secondary">#5B6577</color>
+</resources>
